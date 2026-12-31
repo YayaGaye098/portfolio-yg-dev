@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/portfolio-yg-dev/static/css/main.c8e706ee.css",
+    "main.js": "/portfolio-yg-dev/static/js/main.ecc38350.js",
+    "static/css/64.bba8fa55.chunk.css": "/portfolio-yg-dev/static/css/64.bba8fa55.chunk.css",
+    "static/js/64.98920275.chunk.js": "/portfolio-yg-dev/static/js/64.98920275.chunk.js",
+    "static/media/Montserrat-Regular.ttf": "/portfolio-yg-dev/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
+    "static/media/ugbLogo.png": "/portfolio-yg-dev/static/media/ugbLogo.d85da62070e9cdae005c.png",
+    "static/media/yaya-gaye.jpg": "/portfolio-yg-dev/static/media/yaya-gaye.433c970823322f82b76d.jpg",
+    "static/media/Agustina.woff": "/portfolio-yg-dev/static/media/Agustina.eb0c59dda4cc308cba96.woff",
+    "static/media/manOnTable.svg": "/portfolio-yg-dev/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
+    "static/media/developerActivity.svg": "/portfolio-yg-dev/static/media/developerActivity.2c0445cae86f4243433a2f5a22b2c031.svg",
+    "static/media/skill.svg": "/portfolio-yg-dev/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
+    "index.html": "/portfolio-yg-dev/index.html",
+    "static/media/talksCardBack.svg": "/portfolio-yg-dev/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
+    "main.c8e706ee.css.map": "/portfolio-yg-dev/static/css/main.c8e706ee.css.map",
+    "main.ecc38350.js.map": "/portfolio-yg-dev/static/js/main.ecc38350.js.map",
+    "64.bba8fa55.chunk.css.map": "/portfolio-yg-dev/static/css/64.bba8fa55.chunk.css.map",
+    "64.98920275.chunk.js.map": "/portfolio-yg-dev/static/js/64.98920275.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c8e706ee.css",
+    "static/js/main.ecc38350.js"
+  ]
+}
