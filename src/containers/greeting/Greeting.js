@@ -71,7 +71,7 @@ export default function Greeting() {
                 <Button text="Voir mes projets" href="#projects" />
                 {greeting.resumeLink && (
                   <a
-                    href={greeting.resumeLink}
+                    href={`${process.env.PUBLIC_URL}${greeting.resumeLink}`}
                     download="CV_Yaya_Gaye.pdf"
                     target="_blank"
                     rel="noreferrer"
