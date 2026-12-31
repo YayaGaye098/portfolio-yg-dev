@@ -4,6 +4,12 @@ import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation";
 import profilePhoto from "./assets/images/yaya-gaye.jpg";
 import ugbLogo from "./assets/images/ugbLogo.png";
+import yeggleLogo from "./assets/images/yeggleLogo.png";
+import flstmLogo from "./assets/images/flstmLogo.svg";
+import churnLogo from "./assets/images/churnLogo.svg";
+import jokkoLogo from "./assets/images/jokkoLogo.svg";
+import brainfinLogo from "./assets/images/brainfinLogo.svg";
+import aventurierLogo from "./assets/images/aventurierLogo.svg";
 
 // Splash Screen
 const splashScreen = {
@@ -82,6 +88,7 @@ const skillsSection = {
         {name: "Django", icon: "fas fa-layer-group"},
         {name: "Java", icon: "fab fa-java"},
         {name: "Spring Boot", icon: "fas fa-leaf"},
+        {name: "JHipster", icon: "fas fa-rocket"},
         {name: "Laravel", icon: "fab fa-laravel"},
         {name: "API REST", icon: "fas fa-exchange-alt"},
         {name: "JWT", icon: "fas fa-key"}
@@ -223,6 +230,7 @@ const bigProjects = {
     "UNE SÉLECTION DE PROJETS EN INTELLIGENCE ARTIFICIELLE, DATA ENGINEERING ET DÉVELOPPEMENT FULL-STACK",
   projects: [
     {
+      image: yeggleLogo,
       projectName: "YEGGLE – Signalement citoyen intelligent",
       projectDesc:
         "Plateforme de signalement citoyen assistée par intelligence artificielle (assistant Gorgui) permettant aux populations de signaler des problèmes urbains (déchets, fuites d'eau, éclairage public) par texte ou messages vocaux en français et en wolof, avec intégration WhatsApp, RAG et tableau de bord géographique. Technologies : Python, FastAPI, IA générative, RAG, WhatsApp API.",
@@ -234,6 +242,7 @@ const bigProjects = {
       ]
     },
     {
+      image: flstmLogo,
       projectName: "Fractional Deep Mobility (F-LSTM) – Mémoire de Master",
       projectDesc:
         "Conception d'une cellule LSTM à mémoire fractionnaire (Grünwald-Letnikov) avec apprentissage de l'ordre fractionnaire pour la prédiction de trajectoires GPS bruitées en zone urbaine (GeoLife, T-Drive, YJMob100K). Mémoire soutenu avec la mention Très Bien (17/20). Technologies : Python, PyTorch, Deep Learning, LSTM, Machine Learning, Google Colab.",
@@ -245,6 +254,7 @@ const bigProjects = {
       ]
     },
     {
+      image: churnLogo,
       projectName: "Churn Senegal Telecom",
       projectDesc:
         "Solution complète de prédiction du désabonnement client dans les télécommunications : analyse et préparation des données, entraînement de modèles ML, suivi des expériences avec MLflow, API de prédiction FastAPI et dashboard Streamlit. Technologies : Python, Pandas, Scikit-learn, FastAPI, Streamlit, MLflow.",
@@ -256,18 +266,21 @@ const bigProjects = {
       ]
     },
     {
+      image: jokkoLogo,
       projectName: "JOKKO ERP",
       projectDesc:
         "Application de gestion destinée aux pharmacies et postes de santé permettant de centraliser les opérations quotidiennes et de faciliter le suivi des activités. Technologies : Laravel, PHP, MySQL, JavaScript.",
       footerLink: []
     },
     {
+      image: brainfinLogo,
       projectName: "BrainFin BI",
       projectDesc:
         "Solution de Business Intelligence destinée aux PME pour l'importation de fichiers Excel/CSV, l'analyse financière, la visualisation des KPIs et l'intégration future d'un assistant intelligent basé sur le RAG. Technologies : Python, BI, SQL, RAG.",
       footerLink: []
     },
     {
+      image: aventurierLogo,
       projectName: "Aventurier Blvck – Agence d'excursions",
       projectDesc:
         "Refonte d'un site PHP en application Angular + FastAPI pour une agence d'excursions et de séjours au Sénégal : site public, espace d'administration, blog, API REST sécurisée (JWT) et migration MySQL. Technologies : Angular, TypeScript, Python, FastAPI, MySQL.",
