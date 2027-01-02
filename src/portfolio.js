@@ -55,13 +55,16 @@ const skillsSection = {
     "DÉVELOPPEMENT FULL-STACK, DATA ENGINEERING, BUSINESS INTELLIGENCE & INTELLIGENCE ARTIFICIELLE",
   skills: [
     emoji(
-      "⚡ Conception d'applications web complètes et d'API REST sécurisées (Angular, React, FastAPI, Spring Boot, Laravel)"
+      "⚡ Conception d'applications web complètes et d'API REST sécurisées (Angular, React, FastAPI, Spring Boot, JHipster, Laravel)"
     ),
     emoji(
       "⚡ Ingénierie des données, ETL et tableaux de bord décisionnels (SQL, PostgreSQL, Talend, Power BI, Tableau)"
     ),
     emoji(
       "⚡ Modélisation Deep Learning, séries temporelles (LSTM fractionnaire), Machine Learning et systèmes RAG (PyTorch, Scikit-learn)"
+    ),
+    emoji(
+      "⚡ Conteneurisation, automatisation CI/CD et déploiement continu (Docker, GitHub Actions, Git, Vercel, Linux)"
     )
   ],
   skillCategories: [
@@ -124,13 +127,17 @@ const skillsSection = {
       ]
     },
     {
-      category: "Outils",
-      icon: "fas fa-tools",
+      category: "DevOps, CI/CD & Outils",
+      icon: "fas fa-infinity",
       items: [
+        {name: "CI/CD", icon: "fas fa-infinity"},
+        {name: "GitHub Actions", icon: "fab fa-github"},
+        {name: "Docker", icon: "fab fa-docker"},
         {name: "Git", icon: "fab fa-git-alt"},
         {name: "GitHub", icon: "fab fa-github"},
+        {name: "Vercel", icon: "fas fa-cloud-upload-alt"},
+        {name: "Linux", icon: "fab fa-linux"},
         {name: "VS Code", icon: "fas fa-code"},
-        {name: "Docker", icon: "fab fa-docker"},
         {name: "Postman", icon: "fas fa-paper-plane"},
         {name: "Jupyter Notebook", icon: "fas fa-book-open"},
         {name: "Google Colab", icon: "fas fa-cloud"}
@@ -142,10 +149,12 @@ const skillsSection = {
     {skillName: "React", fontAwesomeClassname: "fab fa-react"},
     {skillName: "Python", fontAwesomeClassname: "fab fa-python"},
     {skillName: "Java", fontAwesomeClassname: "fab fa-java"},
+    {skillName: "JHipster", fontAwesomeClassname: "fas fa-rocket"},
     {skillName: "Laravel", fontAwesomeClassname: "fab fa-laravel"},
     {skillName: "JavaScript", fontAwesomeClassname: "fab fa-js"},
     {skillName: "SQL", fontAwesomeClassname: "fas fa-database"},
     {skillName: "Docker", fontAwesomeClassname: "fab fa-docker"},
+    {skillName: "CI/CD", fontAwesomeClassname: "fas fa-infinity"},
     {skillName: "Git", fontAwesomeClassname: "fab fa-git-alt"}
   ],
   display: true
