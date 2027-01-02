@@ -1,9 +1,17 @@
-import React, {useContext} from "react";
+import React, {useContext, useState} from "react";
 import "./StartupProjects.scss";
 import {bigProjects} from "../../portfolio";
 import StyleContext from "../../contexts/StyleContext";
 
+const MAX_DESC_LENGTH = 140;
+
 export default function StartupProject() {
+  const [expanded, setExpanded] = useState({});
+
+  function toggleExpand(index) {
+    setExpanded(prev => ({...prev, [index]: !prev[index]}));
+  }
+
   function openUrlInNewTab(url) {
     if (!url) {
       return;
@@ -61,7 +69,36 @@ export default function StartupProject() {
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
                       }
                     >
-                      {project.projectDesc}
+                      {(() => {
+                        const text = project.projectDesc || "";
+                        const isLong = text.length > MAX_DESC_LENGTH;
+                        const isOpen = !!expanded[i];
+                        if (!isLong) return text;
+                        const shortText =
+                          text.slice(0, MAX_DESC_LENGTH).replace(/\s+\S*$/, "") +
+                          "... ";
+                        return (
+                          <>
+                            {isOpen ? text + " " : shortText}
+                            <button
+                              type="button"
+                              onClick={() => toggleExpand(i)}
+                              style={{
+                                background: "none",
+                                border: "none",
+                                padding: 0,
+                                color: "#8c43ce",
+                                fontWeight: 600,
+                                cursor: "pointer",
+                                fontSize: "inherit",
+                                textDecoration: "underline"
+                              }}
+                            >
+                              {isOpen ? "Réduire" : "Lire la suite"}
+                            </button>
+                          </>
+                        );
+                      })()}
                     </p>
                     {project.footerLink ? (
                       <div className="project-card-footer">
